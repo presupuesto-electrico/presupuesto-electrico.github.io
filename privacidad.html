@@ -15,13 +15,15 @@
 </head>
 <body>
 <h1>Política de privacidad</h1>
-<p class="fecha">Presupuesto Eléctrico · vigente desde el 10 de noviembre de 2026</p>
+<p class="fecha">Presupuesto Eléctrico · vigente desde el 11 de diciembre de 2026</p>
 
 <p>Presupuesto Eléctrico es una app para que electricistas armen presupuestos de
 mano de obra. Está pensada para funcionar sin conexión: <strong>tus
 presupuestos, tus clientes, tus datos de instalador y los PDF que generás quedan
-en tu teléfono</strong>. A internet sólo van dos cosas: tu cuenta y, si aceptás
-aportar, los precios de los presupuestos que te aceptaron.</p>
+en tu teléfono</strong>. A internet sólo van tres cosas: tu identificador de
+usuario (o tu cuenta, si creaste una), las métricas de uso de la app y, si
+aceptás aportar, los precios de los presupuestos que te aceptaron. Ninguna lleva
+datos de tus clientes.</p>
 
 <h2>Qué guarda la app en tu teléfono</h2>
 <ul>
@@ -35,14 +37,26 @@ aportar, los precios de los presupuestos que te aceptaron.</p>
 privado de la app. No hay sincronización en la nube: ni tus clientes ni tus
 presupuestos se copian a ningún servidor.</p>
 
-<h2>Tu cuenta</h2>
-<p>Para entrar a la app creás una cuenta gratuita con tu email y una contraseña.
-La cuenta sirve para saber quién usa la app; no se usa para publicidad, ni se
-vende, ni se comparte con nadie.</p>
+<h2>Tu usuario y tu cuenta</h2>
+<p>La app se usa sin registrarse. La primera vez que tiene conexión crea sola un
+<strong>usuario anónimo</strong>: un identificador al azar, sin pedirte ningún
+dato. <strong>Crear una cuenta es optativo</strong>: desde <em>Mi cuenta</em> le
+agregás al mismo usuario tu email y una contraseña, o tu cuenta de Google, por
+ejemplo para entrar desde otro teléfono. El usuario y la cuenta sirven para saber quién usa la app;
+no se usan para publicidad, ni se venden, ni se comparten con nadie.</p>
 <ul>
-  <li><strong>Qué se guarda:</strong> tu email, cuándo creaste la cuenta y
-      cuándo entraste por última vez. La contraseña no la ve nadie: el servicio
-      de cuentas la guarda cifrada.</li>
+  <li><strong>Qué se guarda:</strong> el identificador del usuario, cuándo se
+      creó y cuándo se usó por última vez; si creaste una cuenta, además tu
+      email. La contraseña no la ve nadie: el servicio de cuentas la guarda
+      cifrada.</li>
+  <li><strong>Con Google:</strong> si elegís <em>Seguir con Google</em>, Google
+      le da a la app un comprobante firmado de tu cuenta, con tu email y un
+      identificador de tu cuenta de Google, y la app se lo pasa al servicio de
+      cuentas para entrar. Ese comprobante también trae el nombre y el enlace a
+      la foto de perfil de tu cuenta de Google: el servicio de cuentas los
+      guarda junto con el email y el identificador, pero la app no los usa ni
+      los muestra. La app no recibe tu contraseña de Google ni tiene acceso a
+      nada más de tu cuenta de Google (ni contactos, ni mails, ni Drive).</li>
   <li><strong>Dónde:</strong> en Supabase, el servicio que procesa esos datos
       por cuenta del desarrollador, en servidores que pueden estar fuera de
       Argentina; ver la <a href="https://supabase.com/privacy">política de
@@ -52,8 +66,52 @@ vende, ni se comparte con nadie.</p>
       condiciones de la app, un aviso con anticipación.</li>
   <li><strong>En el teléfono:</strong> la app guarda la sesión en un archivo
       privado, aparte de tus datos y fuera de las copias de seguridad, para
-      poder abrir sin conexión.</li>
-  <li><strong>Cuánto tiempo:</strong> hasta que elimines la cuenta.</li>
+      poder abrir sin conexión: tu identificador de usuario, tu email si tenés
+      cuenta y si entraste con Google. Nada más de tu cuenta de Google queda en
+      el teléfono.</li>
+  <li><strong>Cuánto tiempo:</strong> hasta que elimines el usuario o la
+      cuenta.</li>
+</ul>
+
+<h2>Métricas de uso</h2>
+<p>Para mejorar la app medimos cómo se usa: si la gente la abre, si llega a armar
+un presupuesto y dónde se traba. Las métricas las manda la app de todos los
+usuarios, con cuenta o sin ella; no hay una opción para apagarlas. <strong>Nunca
+llevan datos de tus clientes.</strong></p>
+<p><strong>Qué se manda:</strong> una lista de cosas que pasaron en la app,
+elegidas de una lista cerrada:</p>
+<ul>
+  <li>Que abriste la app, creaste un presupuesto, agregaste un trabajo (si era
+      de la lista de precios o escrito a mano), cambiaste un precio (si fue el
+      ajuste general, el de un trabajo o un precio fijo), generaste el PDF, lo
+      mandaste (si salió por WhatsApp o por el menú de compartir), lo marcaste
+      aceptado o creaste la cuenta.</li>
+  <li>Las búsquedas en la lista de precios que no encontraron nada: el texto
+      que escribiste, sin los números largos (teléfonos, documentos, alturas) y
+      cortado a 40 letras. Si coincide con el nombre o la calle de algún
+      cliente que tenés guardado, no se manda.</li>
+  <li>Que se mandó o se retiró un aporte de precios, sólo con el día (ver más
+      abajo).</li>
+</ul>
+<p>Cada una va con la fecha y la hora del teléfono, un identificador al azar de
+esa vez que abriste la app (para agrupar lo que hiciste seguido), la versión de
+la app y tu identificador de usuario. Las de los aportes van sólo con el día y
+sin el identificador de esa vez, para que no se puedan atar a un aporte.</p>
+<p><strong>Qué no se manda nunca:</strong> el nombre, el teléfono, la dirección
+ni las notas de tus clientes, la dirección de la obra, el título, el número ni
+los importes del presupuesto, la descripción de los trabajos, tus datos de
+instalador ni el PDF.</p>
+<ul>
+  <li><strong>Tu identificador:</strong> el servidor no guarda el de tu usuario
+      tal cual sino transformado con una clave que vive sólo en el servidor,
+      distinta de la de los aportes: sirve para contar personas sin saber
+      quiénes son, y no se puede cruzar con tus aportes.</li>
+  <li><strong>Para qué:</strong> sólo para mejorar la app. No se usan para
+      publicidad, ni se venden, ni se comparten.</li>
+  <li><strong>Dónde:</strong> en Supabase, el mismo servicio de la cuenta.</li>
+  <li><strong>Sin conexión:</strong> esperan en el teléfono y salen cuando hay
+      red.</li>
+  <li><strong>Cuánto tiempo:</strong> se borran a los 6 meses.</li>
 </ul>
 
 <h2>Precios sugeridos y tus aportes</h2>
@@ -87,10 +145,10 @@ Tampoco se aportan los trabajos que escribís a mano, sólo los del catálogo.</
       los demás en el cálculo y que puedas retirar lo tuyo.</li>
   <li><strong>Qué presupuestos entran:</strong> sólo los que mandaste al cliente
       y marcaste aceptados, y nada aceptado hace más de 60 días.</li>
-  <li><strong>Retirar:</strong> si le quitás el “aceptado” a un presupuesto,
-      su aporte se retira del servidor. Si lo borrás, la app te pregunta si
-      retirás el aporte o lo dejás: dejado, sigue siendo anónimo y se borra
-      por antigüedad.</li>
+  <li><strong>Retirar:</strong> en un presupuesto aceptado, “Retirar mi aporte”
+      lo saca del servidor; quitarle el “aceptado” también. Borrar el
+      presupuesto no lo retira: sigue siendo anónimo y se borra por
+      antigüedad. Si no lo querés, retiralo antes de borrar el presupuesto.</li>
   <li><strong>Si dejás de aportar:</strong> no se manda nada más y dejás de ver
       los precios sugeridos. Lo que ya se había enviado queda hasta que se borra
       por antigüedad.</li>
@@ -100,10 +158,12 @@ Tampoco se aportan los trabajos que escribís a mano, sólo los del catálogo.</
 </ul>
 
 <h2>Conexión a internet</h2>
-<p>La app se conecta para tres cosas:</p>
+<p>La app se conecta para cuatro cosas:</p>
 <ul>
-  <li><strong>Tu cuenta:</strong> entrar y confirmar cada tanto que sigue
-      vigente.</li>
+  <li><strong>Tu usuario o tu cuenta:</strong> crear el usuario anónimo, entrar
+      y confirmar cada tanto que sigue vigente.</li>
+  <li><strong>Las métricas de uso:</strong> las manda en tandas, al abrir la
+      app y un rato después de usarla.</li>
   <li><strong>El catálogo de precios:</strong> cada tres días como máximo
       pregunta si hay un catálogo más nuevo y, si lo hay, lo baja. Ese pedido no
       lleva ningún dato tuyo ni de tus clientes.</li>
@@ -122,15 +182,16 @@ pedís, y a partir de ahí lo que mandás queda sujeto a las políticas de esa
 aplicación.</p>
 
 <h2>Permisos</h2>
-<p>La app sólo pide acceso a internet, para la cuenta, el catálogo y los
-aportes. También consulta si tenés WhatsApp instalado, para ofrecerte ese botón.
+<p>La app sólo pide acceso a internet, para la cuenta, el catálogo, las
+métricas de uso y los aportes. También consulta si tenés WhatsApp instalado, para ofrecerte ese botón.
 No usa ubicación, cámara, contactos ni el almacenamiento compartido del
 teléfono.</p>
 
-<h2>Sin publicidad ni estadísticas</h2>
+<h2>Sin publicidad ni servicios de terceros</h2>
 <p>La app no tiene anuncios, ni compras, ni herramientas de estadísticas,
-seguimiento o informes de fallas. No hay ningún servicio de terceros midiendo lo
-que hacés adentro.</p>
+seguimiento o informes de fallas de terceros. Las únicas métricas son las
+propias que se explican arriba; no hay ningún otro servicio midiendo lo que
+hacés adentro.</p>
 
 <h2>Copias de seguridad</h2>
 <p>La app te deja guardar una copia de tus datos desde el menú
@@ -146,19 +207,23 @@ reinstalás la app o cambiás de teléfono. La manejás vos desde
 <em>Ajustes &#8594; Google &#8594; Copia de seguridad</em>.</p>
 
 <h2>Borrar tus datos</h2>
-<p><strong>Tu cuenta</strong> la eliminás desde la app (menú ⋮ → <em>Mi
-cuenta</em> → <em>Eliminar mi cuenta</em>); se borra en el momento. Si no podés
-entrar, escribí al mail de contacto desde la dirección de la cuenta y la
-borramos a mano. Tus presupuestos y clientes no se van con la cuenta: siguen en
-el teléfono.</p>
+<p><strong>Tu usuario o tu cuenta</strong> los eliminás desde la app (menú ⋮ →
+<em>Mi cuenta</em> → <em>Eliminar mi cuenta</em>); se borran en el momento. Si
+no podés entrar, escribí al mail de contacto desde la dirección de la cuenta y
+la borramos a mano. Tus presupuestos y clientes no se van con la cuenta: siguen
+en el teléfono.</p>
+<p>Al eliminar tu usuario o tu cuenta se borran también, en el momento, las
+métricas de uso que ya llegaron y las que esperaban en el teléfono para salir.
+Si no, las métricas se borran solas a los 6 meses.</p>
 <p>Podés borrar presupuestos y clientes desde la app. Al desinstalarla, o al
 borrar sus datos desde los ajustes de Android, se elimina todo lo que guardó en
 el teléfono. Si tenías activada la copia de seguridad de Android, esa copia vive
 en tu cuenta de Google y se borra desde los ajustes de Android; y las copias que
 hayas exportado vos siguen donde las hayas guardado.</p>
 <p>Los aportes de precios no quedan ligados a tu cuenta, así que borrarla no los
-alcanza: se borran solos a los seis meses. Si querés retirar uno antes, quitale
-el “aceptado” al presupuesto, o borralo y elegí retirar el aporte.</p>
+alcanza: se borran solos a los seis meses. Si querés retirar uno antes, abrí el
+presupuesto y tocá “Retirar mi aporte” (o quitale el “aceptado”), antes de
+borrarlo.</p>
 
 <h2>Menores</h2>
 <p>La app está dirigida a profesionales adultos y no está destinada a menores de
