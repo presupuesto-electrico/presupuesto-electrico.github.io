@@ -15,15 +15,15 @@
 </head>
 <body>
 <h1>Política de privacidad</h1>
-<p class="fecha">Presupuesto Eléctrico · vigente desde el 11 de diciembre de 2026</p>
+<p class="fecha">Presupuesto Eléctrico · vigente desde el 14 de diciembre de 2026</p>
 
 <p>Presupuesto Eléctrico es una app para que electricistas armen presupuestos de
 mano de obra. Está pensada para funcionar sin conexión: <strong>tus
 presupuestos, tus clientes, tus datos de instalador y los PDF que generás quedan
-en tu teléfono</strong>. A internet sólo van tres cosas: tu identificador de
-usuario (o tu cuenta, si creaste una), las métricas de uso de la app y, si
-aceptás aportar, los precios de los presupuestos que te aceptaron. Ninguna lleva
-datos de tus clientes.</p>
+en tu teléfono</strong>. A internet sólo van cuatro cosas: tu identificador de
+usuario (o tu cuenta, si creaste una), las métricas de uso de la app, lo que nos
+escribas desde “Contame qué cambiarías” y, si aceptás aportar, los precios de
+los presupuestos que te aceptaron. Ninguna lleva datos de tus clientes.</p>
 
 <h2>Qué guarda la app en tu teléfono</h2>
 <ul>
@@ -82,14 +82,21 @@ llevan datos de tus clientes.</strong></p>
 elegidas de una lista cerrada:</p>
 <ul>
   <li>Que abriste la app, creaste un presupuesto, agregaste un trabajo (si era
-      de la lista de precios o escrito a mano), cambiaste un precio (si fue el
-      ajuste general, el de un trabajo o un precio fijo), generaste el PDF, lo
-      mandaste (si salió por WhatsApp o por el menú de compartir), lo marcaste
-      aceptado o creaste la cuenta.</li>
+      de la lista de precios, del trabajo guiado o escrito a mano), cambiaste un
+      precio (si fue el ajuste general, el de un trabajo o un precio fijo),
+      generaste el PDF, lo mandaste (si salió por WhatsApp o por el menú de
+      compartir), lo marcaste aceptado o creaste la cuenta.</li>
+  <li>Si usaste el trabajo guiado: que lo abriste, qué trabajo de la lista
+      elegiste y si lo dejaste sin agregar.</li>
+  <li>Que la app te ofreció crear la cuenta o te pidió que la puntúes en Google
+      Play, y desde dónde (por ejemplo, al marcar un presupuesto aceptado).</li>
+  <li>Los trabajos que escribís a mano (ítems libres): el texto, limpio igual
+      que las búsquedas, para saber qué le falta a la lista de precios.</li>
   <li>Las búsquedas en la lista de precios que no encontraron nada: el texto
       que escribiste, sin los números largos (teléfonos, documentos, alturas) y
-      cortado a 40 letras. Si coincide con el nombre o la calle de algún
-      cliente que tenés guardado, no se manda.</li>
+      cortado a 40 letras. Si tiene un mail o una página web, o coincide con el
+      nombre o la calle de algún cliente que tenés guardado o del presupuesto
+      que estás armando, no se manda.</li>
   <li>Que se mandó o se retiró un aporte de precios, sólo con el día (ver más
       abajo).</li>
 </ul>
@@ -99,8 +106,8 @@ la app y tu identificador de usuario. Las de los aportes van sólo con el día y
 sin el identificador de esa vez, para que no se puedan atar a un aporte.</p>
 <p><strong>Qué no se manda nunca:</strong> el nombre, el teléfono, la dirección
 ni las notas de tus clientes, la dirección de la obra, el título, el número ni
-los importes del presupuesto, la descripción de los trabajos, tus datos de
-instalador ni el PDF.</p>
+los importes del presupuesto, tus datos de instalador ni el PDF. De lo que
+escribís a mano sólo va lo que se dice arriba, limpio.</p>
 <ul>
   <li><strong>Tu identificador:</strong> el servidor no guarda el de tu usuario
       tal cual sino transformado con una clave que vive sólo en el servidor,
@@ -113,6 +120,16 @@ instalador ni el PDF.</p>
       red.</li>
   <li><strong>Cuánto tiempo:</strong> se borran a los 6 meses.</li>
 </ul>
+
+<h2>Sugerencias</h2>
+<p>Desde el menú, “Contame qué cambiarías” te deja escribirnos qué le falta a la
+app o qué cambiarías. Lo que mandes va a Supabase con la versión de la app, la
+fecha, tu identificador transformado (como en las métricas) y, sólo si lo
+escribís, un contacto para que te contestemos (un WhatsApp o un mail). No va
+nada más: ni tus presupuestos ni tus clientes, así que no escribas datos de
+ellos. Lo leemos sólo para mejorar la app; se borra a los 12 meses o al
+eliminar tu usuario o tu cuenta. Sin conexión no sale: te avisa y el texto
+queda para que lo vuelvas a mandar.</p>
 
 <h2>Precios sugeridos y tus aportes</h2>
 <p>Los precios sugeridos de la app salen de lo que cobran los electricistas que
@@ -158,12 +175,13 @@ Tampoco se aportan los trabajos que escribís a mano, sólo los del catálogo.</
 </ul>
 
 <h2>Conexión a internet</h2>
-<p>La app se conecta para cuatro cosas:</p>
+<p>La app se conecta para cinco cosas:</p>
 <ul>
   <li><strong>Tu usuario o tu cuenta:</strong> crear el usuario anónimo, entrar
       y confirmar cada tanto que sigue vigente.</li>
   <li><strong>Las métricas de uso:</strong> las manda en tandas, al abrir la
       app y un rato después de usarla.</li>
+  <li><strong>Las sugerencias:</strong> sólo cuando tocás “Mandar”.</li>
   <li><strong>El catálogo de precios:</strong> cada tres días como máximo
       pregunta si hay un catálogo más nuevo y, si lo hay, lo baja. Ese pedido no
       lleva ningún dato tuyo ni de tus clientes.</li>
@@ -192,6 +210,10 @@ teléfono.</p>
 seguimiento o informes de fallas de terceros. Las únicas métricas son las
 propias que se explican arriba; no hay ningún otro servicio midiendo lo que
 hacés adentro.</p>
+<p>Cada tanto, después de un buen momento (como marcar un presupuesto
+aceptado), la app le pide a Google Play que te muestre el cuadro para puntuarla.
+Ese cuadro es de Play: lo que pongas va a Google según sus políticas, y la app
+no se entera de si puntuaste ni de qué.</p>
 
 <h2>Copias de seguridad</h2>
 <p>La app te deja guardar una copia de tus datos desde el menú
@@ -213,8 +235,9 @@ no podés entrar, escribí al mail de contacto desde la dirección de la cuenta 
 la borramos a mano. Tus presupuestos y clientes no se van con la cuenta: siguen
 en el teléfono.</p>
 <p>Al eliminar tu usuario o tu cuenta se borran también, en el momento, las
-métricas de uso que ya llegaron y las que esperaban en el teléfono para salir.
-Si no, las métricas se borran solas a los 6 meses.</p>
+métricas de uso que ya llegaron y las que esperaban en el teléfono para salir,
+y las sugerencias que mandaste. Si no, las métricas se borran solas a los 6
+meses y las sugerencias a los 12.</p>
 <p>Podés borrar presupuestos y clientes desde la app. Al desinstalarla, o al
 borrar sus datos desde los ajustes de Android, se elimina todo lo que guardó en
 el teléfono. Si tenías activada la copia de seguridad de Android, esa copia vive
